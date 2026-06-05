@@ -1,0 +1,603 @@
+{
+	"Slots": [
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^EXO_PLOUGH",
+			"Amount": 0,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 9,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_EXGUN4#02699",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 6,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_EXGUN4#72135",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 7,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_GUN",
+			"Amount": 188,
+			"MaxAmount": 200,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 8,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_EXGUN4#70324",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 5,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_LASER",
+			"Amount": 179,
+			"MaxAmount": 200,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 4,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_LASER1",
+			"Amount": 0,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 8,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_EXLAS4#28182",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 5,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_EXLAS4#62295",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 6,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_EXLAS4#67879",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 7,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^EXO_PROT_HOT",
+			"Amount": 0,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 7,
+				"Y": 2
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_SCAN",
+			"Amount": 0,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 0,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_SCAN2",
+			"Amount": 0,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 1,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_SCAN1",
+			"Amount": 0,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 2,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_BOOST",
+			"Amount": 0,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 0,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_BOOST4#72226",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 1,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_BOOST4#20247",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 2,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^EXO_PROT_TOX",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 8,
+				"Y": 2
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_BOOST4#83487",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 3,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^EXO_REFINER",
+			"Amount": 0,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 3,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_SCOPE",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 9,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^EXO_PROT_RAD",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 9,
+				"Y": 2
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_GRIP2",
+			"Amount": 100,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 0,
+				"Y": 2
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_EXENG4#44539",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 2,
+				"Y": 2
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_EXENG4#63661",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 3,
+				"Y": 2
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^UP_EXENG4#24965",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 4,
+				"Y": 2
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^VEHICLE_ENGINE",
+			"Amount": 275,
+			"MaxAmount": 300,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 5,
+				"Y": 2
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^EXO_RECHARGE",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 1,
+				"Y": 2
+			}
+		},
+		{
+			"Type": {
+				"InventoryType": "Technology"
+			},
+			"Id": "^EXO_PROT_COLD",
+			"Amount": -1,
+			"MaxAmount": 100,
+			"DamageFactor": 0.0,
+			"FullyInstalled": true,
+			"AddedAutomatically": false,
+			"Index": {
+				"X": 6,
+				"Y": 2
+			}
+		}
+	],
+	"ValidSlotIndices": [
+		{
+			"X": 0,
+			"Y": 0
+		},
+		{
+			"X": 1,
+			"Y": 0
+		},
+		{
+			"X": 2,
+			"Y": 0
+		},
+		{
+			"X": 3,
+			"Y": 0
+		},
+		{
+			"X": 4,
+			"Y": 0
+		},
+		{
+			"X": 5,
+			"Y": 0
+		},
+		{
+			"X": 6,
+			"Y": 0
+		},
+		{
+			"X": 7,
+			"Y": 0
+		},
+		{
+			"X": 8,
+			"Y": 0
+		},
+		{
+			"X": 9,
+			"Y": 0
+		},
+		{
+			"X": 0,
+			"Y": 1
+		},
+		{
+			"X": 1,
+			"Y": 1
+		},
+		{
+			"X": 2,
+			"Y": 1
+		},
+		{
+			"X": 3,
+			"Y": 1
+		},
+		{
+			"X": 4,
+			"Y": 1
+		},
+		{
+			"X": 5,
+			"Y": 1
+		},
+		{
+			"X": 6,
+			"Y": 1
+		},
+		{
+			"X": 7,
+			"Y": 1
+		},
+		{
+			"X": 8,
+			"Y": 1
+		},
+		{
+			"X": 9,
+			"Y": 1
+		},
+		{
+			"X": 0,
+			"Y": 2
+		},
+		{
+			"X": 1,
+			"Y": 2
+		},
+		{
+			"X": 2,
+			"Y": 2
+		},
+		{
+			"X": 3,
+			"Y": 2
+		},
+		{
+			"X": 4,
+			"Y": 2
+		},
+		{
+			"X": 5,
+			"Y": 2
+		},
+		{
+			"X": 6,
+			"Y": 2
+		},
+		{
+			"X": 7,
+			"Y": 2
+		},
+		{
+			"X": 8,
+			"Y": 2
+		},
+		{
+			"X": 9,
+			"Y": 2
+		}
+	],
+	"Class": {
+		"InventoryClass": "C"
+	},
+	"StackSizeGroup": {
+		"InventoryStackSizeGroup": "Vehicle"
+	},
+	"BaseStatValues": [],
+	"SpecialSlots": [
+		{
+			"Type": {
+				"InventorySpecialSlotType": "TechBonus"
+			},
+			"Index": {
+				"X": 8,
+				"Y": 0
+			}
+		},
+		{
+			"Type": {
+				"InventorySpecialSlotType": "TechBonus"
+			},
+			"Index": {
+				"X": 7,
+				"Y": 1
+			}
+		},
+		{
+			"Type": {
+				"InventorySpecialSlotType": "TechBonus"
+			},
+			"Index": {
+				"X": 5,
+				"Y": 2
+			}
+		}
+	],
+	"Width": 10,
+	"Height": 3,
+	"IsCool": false,
+	"Name": "",
+	"Version": 1,
+	"NumSlotsFromTech": 0
+}
